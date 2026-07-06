@@ -1,0 +1,639 @@
+body {
+    padding: 0px;
+   
+
+}
+
+.section1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    background-color: white;
+    text-decoration: none;
+    width: 100%;
+    height: 100px;
+    z-index: 10000;
+}
+
+.section1 h1 {
+    width: 700px;
+}
+
+.section1 .links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.section1 .links .li {
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    padding: 1px;
+    width: 200px;
+    text-decoration: none;
+}
+
+.section1 .links a {
+    text-decoration: none;
+    color: black;
+}
+
+.section1 .links .home a {
+    color: red;
+}
+
+.section2 {
+    background-image: url(./banner-01.jpg);
+    padding-top: 500px;
+}
+
+.section2 .para {
+    background-color: white;
+    position: absolute;
+    top: 200px;
+    left: 363px;
+    font-size: 20px;
+    padding: 5px;
+
+}
+
+.section2 h1 {
+    color: white;
+    font-size: 40px;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+}
+
+.section3 {
+    display: flex;
+    gap: 30px;
+    margin-top: 9%;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 20px;
+    margin-bottom: 100px;
+
+
+}
+
+.section3 .img {
+    width: 33%;
+    height: 500px;
+
+}
+
+.section3 .data {
+    width: 33%;
+    height: 500px;
+}
+
+.section3 .icons {
+    box-shadow: 1;
+    width: 33%;
+    height: 500px;
+    box-shadow: 0px 0px 15px 0px;
+    border-radius: 5px;
+}
+
+.section3 .icons .icon1 {
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+
+.section3 .icons .icon1 img {
+    width: 80px;
+    height: 80px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.section3 .icons .icon1 p {
+    opacity: 0.5;
+}
+
+.section3 .icons .icon1 h1 {
+    position: relative;
+    margin-bottom: -5px;
+}
+
+
+
+.section3 .icons .icon2 {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+}
+
+.section3 .icons .icon2 img {
+    width: 80px;
+    height: 80px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.section3 .icons .icon2 p {
+    opacity: 0.5;
+}
+
+.section3 .icons .icon2 h1 {
+    position: relative;
+    margin-bottom: -5px;
+}
+
+
+
+
+.section3 .icons .icon3 {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+}
+
+.section3 .icons .icon3 img {
+    width: 80px;
+    height: 80px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.section3 .icons .icon3 p {
+    opacity: 0.5;
+}
+
+.section3 .icons .icon3 h1 {
+    position: relative;
+    margin-bottom: -5px;
+}
+
+
+
+.section3 .icons .icon4 {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+}
+
+.section3 .icons .icon4 img {
+    width: 80px;
+    height: 80px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.section3 .icons .icon4 p {
+    opacity: 0.5;
+}
+
+.section3 .icons .icon4 h1 {
+    position: relative;
+    margin-bottom: -5px;
+}
+
+.section4 {
+    background-image: url(./video-bg.jpg);
+    text-align: center;
+    height: 500px;
+    position: relative;
+    margin-bottom: 300px;
+
+
+}
+
+.section4 img {
+    height: 350px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.section4 i {
+    position: absolute;
+    top: 450px;
+    left: 650px;
+    width: 40px;
+    height: 40px;
+    font-size: 40px;
+    border-color: red;
+    color: white;
+    box-shadow: 0px 0px 15px 4px red;
+    border-radius: 50%;
+    background-color: red;
+
+}
+
+.section5 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 200px;
+}
+
+.section5 .card1 {
+    background-color: rgb(250, 196, 205);
+    width: 200px;
+    display: flex;
+    gap: 20px;
+    height: 50px;
+    padding: 20px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-content: center;
+    position: relative;
+}
+
+.section5 .card1 i {
+    position: absolute;
+    top: -15px;
+    left: 220px;
+    font-size: 30px;
+}
+
+.section5 .card2 {
+    background-color: rgb(250, 196, 205);
+    width: 200px;
+    display: flex;
+    gap: 20px;
+    height: 50px;
+    padding: 20px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-content: center;
+    font-size: 15px;
+    position: relative;
+}
+
+.section5 .card2 i {
+    position: absolute;
+    top: -15px;
+    left: 220px;
+    font-size: 30px;
+}
+
+.section5 .card3 {
+    background-color: rgb(250, 196, 205);
+    width: 200px;
+    display: flex;
+    gap: 20px;
+    height: 50px;
+    padding: 20px;
+    border-radius: 5px;
+    align-items: center;
+    font-size: 15px;
+    justify-content: space-evenly;
+    position: relative;
+
+}
+
+.section5 .card3 i {
+    position: absolute;
+    top: -15px;
+    left: 220px;
+    font-size: 30px;
+}
+
+.section6 {
+    background-color: rgb(247, 247, 248);
+}
+
+.section6 .header {
+    display: flex;
+    padding: 50px;
+    gap: 500px;
+    align-items: center;
+    height: 150px;
+}
+
+.section6 .header .btn {
+    gap: 40px;
+    padding: 30px;
+}
+
+.section6 .body {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+
+}
+
+.section6 .body .card {
+    box-shadow: 0px 0px 15px 0px;
+    border-radius: 5px;
+    width: 330px;
+    height: 380px;
+}
+
+.section6 .body .card .p {
+    display: flex;
+    gap: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6 .body .card p {
+    opacity: 0.5;
+}
+
+.section6 .body .card h1 {
+    text-align: end;
+}
+
+.section6 .body .card hr {
+    width: 200px;
+    opacity: 0.7;
+}
+
+.section6 .body a {
+    font: 20px;
+    padding: 20px;
+
+    text-decoration: none;
+    background-color: black;
+    border-radius: 0%;
+}
+
+.section6 .body .data3 {
+    width: 33%;
+}
+
+.section6 .body .data3 i {
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section6 .body .data3 .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: black;
+    width: 200px;
+    border-radius: 50px;
+
+}
+
+.section7 {
+    padding: 40px;
+
+}
+
+.section7 .head {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.section7 .cards {
+    display: flex;
+    padding: 2px;
+    gap: 10px;
+    margin: auto;
+}
+
+.section7 .cards img {
+    width: 350px;
+}
+
+.section7 .cards .det .pri {
+    display: flex;
+    justify-content: end;
+}
+
+.section7 .cards .details p {
+    opacity: 0.7;
+
+}
+
+.section7 .cards .details .two {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.section7 .cards .details .three {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.section7 .cards .first {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+
+}
+
+.section7 .bt {
+    background-color: black;
+    width: 200px;
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.section7 .cards .vill {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+
+}
+
+.section7 .cards .villa {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+}
+
+
+
+
+
+
+.section7 .cardssecond {
+    display: flex;
+    padding: 2px;
+    gap: 10px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.section7 .cardssecond img {
+    width: 350px;
+}
+
+.section7 .cardssecond .det .pri {
+    display: flex;
+    justify-content: end;
+}
+
+.section7 .cardssecond .details p {
+    opacity: 0.7;
+
+}
+
+.section7 .cardssecond .details .two {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.section7 .cardssecond .details .three {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.section7 .cardssecond .condo {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+
+}
+
+.section7 .cardssecond .apar {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+
+}
+
+.section7 .cardssecond .pent {
+    background-color: rgb(238, 231, 222);
+    padding: 30px;
+    border-radius: 8px;
+    width: 33%;
+}
+
+.section8 {
+    background-image: url(../Home/Properties/contact-bg.jpg);
+    height: 500px;
+}
+
+.section8 .info {
+    padding-top: 100px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.section8 .mapp .map {
+    margin-left: 10%;
+    margin-top: 100px;
+}
+
+.section8 .tot {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section8 .tot .phone {
+    display: flex;
+    box-shadow: 0px 0px 6px 0px;
+    justify-content: center;
+    padding: 15px;
+    align-items: center;
+    border-radius: 10px;
+    gap: 15px;
+    height: 60px;
+
+}
+
+.section8 .tot .phone h1 {
+    margin-bottom: 0px;
+}
+
+.section8 .tot .phone img {
+    width: 40px;
+    height: 40px;
+
+}
+
+.section8 .tot .email {
+    display: flex;
+    box-shadow: 0px 0px 6px 0px;
+    justify-content: center;
+    padding: 15px;
+    align-items: center;
+    border-radius: 10px;
+    gap: 15px;
+    height: 60px;
+
+}
+
+.section8 .tot .email h1 {
+    margin-bottom: 0px;
+}
+
+.section8 .tot .email img {
+    width: 40px;
+    height: 40px;
+
+}
+
+.section8 .mapp {
+    display: flex;
+    gap: 130px;
+}
+
+.section8 .form {
+    margin-top: 100px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 0px;
+    padding: 30px;
+    width: 300px;
+    height: 500px;
+    padding-left: 60px;
+    border-radius: 20px;
+}
+
+.section8 .form input {
+    border-radius: 25px;
+    width: 250px;
+    background-color: rgb(205, 211, 216);
+    padding: 10px;
+}
+
+.section9 {
+    background-color: black;
+    color: white;
+    margin-top: 500px;
+    padding: 20px;
+}
+
+.section9 p {
+    padding-left: 400px;
+}
+
+.section1 .menu-btn,#menu {
+    opacity: 0;
+}

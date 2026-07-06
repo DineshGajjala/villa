@@ -1,0 +1,544 @@
+@media(max-width:1400px) {
+    .section1 h1 {
+        width: 500px;
+        justify-content: start;
+    }
+}
+
+
+
+
+@media(max-width:1300px) {
+
+    .section3 {
+        gap: 30px;
+        margin-left: 0px;
+    }
+
+    .section3 .img,
+    .data,
+    .icons {
+        width: 100%;
+        height: 300px;
+    }
+
+    .section6 .header {
+        gap: 200px;
+        margin-left: 100px;
+    }
+}
+
+@media (max-width:1170px) {
+    .section1 h1 {
+        width: 100px;
+        margin-left: 20px;
+        padding-left: 20px;
+        justify-content: start;
+    }
+
+    .section3 {
+        gap: 30px;
+        margin-left: 0px;
+    }
+
+    .section3 .img,
+    .data,
+    .icons {
+        width: 100%;
+        height: 300px;
+    }
+
+    .section6 .header {
+        gap: 200px;
+        margin-left: 100px;
+    }
+
+
+}
+
+@media (max-width:1024px) {
+
+    .section1 h1 {
+        width: 100px;
+        margin-left: 20px;
+        padding-left: 20px;
+        justify-content: start;
+    }
+
+    .section3 {
+        gap: 50px;
+        margin-left: 0px;
+    }
+
+    .section3 .img,
+    .data,
+    .icons {
+        width: 100%;
+        height: 300px;
+    }
+
+    .section4 {
+        position: relative;
+    }
+
+    .section4 i {
+        position: absolute;
+        top: 450px;
+        left: 490px;
+    }
+
+    .section6 .header {
+        gap: 100px;
+    }
+
+    .section6 {
+        width: 1030px;
+    }
+
+    .section6 .body {
+        gap: 20px;
+    }
+
+    .section7 {
+        width: 1024px;
+    }
+
+    .section7 .head {
+        text-align: center;
+    }
+
+    .section7 .cards {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+    }
+
+    .section7 .cards img {
+        width: 100%;
+        height: 270px;
+    }
+
+    .section7 .cards .first {
+        width: 341px;
+    }
+
+    .section7 .cards .vill {
+        width: 341px;
+    }
+
+    .section7 .cards .villa {
+        width: 341px;
+    }
+
+    .section7 .cardssecond {
+        width: 100%;
+    }
+
+    .section7 .cardssecond img {
+        width: 100%;
+        height: 270px;
+    }
+
+    .section7 .cardssecond .condo {
+        width: 33%;
+    }
+
+    .section7 .cardssecond .apar {
+        width: 33%;
+    }
+
+    .section7 .cardssecond .pent {
+        width: 33%;
+    }
+
+    .section8 .mapp .map iframe {
+        width: 512px;
+        margin-left: 0px;
+        padding-left: 0px;
+        margin-right: 0px;
+        padding-right: 0px;
+
+
+    }
+
+    .section8 {
+        margin-left: 0px;
+    }
+
+    .section8 .mapp {
+        width: 512px;
+        margin-left: 0px;
+        padding-left: 0px;
+        margin-right: 0px;
+        padding-right: 0px;
+    }
+
+    .section8 .mapp {
+        margin-right: 0px;
+        margin-left: 0px;
+        padding-left: 0px;
+        padding-right: 0px;
+        gap: 20px;
+    }
+
+    .section8 .form {
+        width: 512px;
+    }
+
+    .section8 .mapp .map .tot .data {
+        margin-top: 200px;
+        font-size: 12px;
+    }
+
+    .section9 p {
+        text-align: center;
+        padding-left: 0px;
+        margin-left: 0px;
+    }
+
+
+}
+
+
+@media (max-width:768px) {
+
+    .section1 {
+        position: relative;
+    }
+
+    .section1 h1 {
+        width: 150px;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .section1 .links {
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 100%;
+        background-color: #7f8c92;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        opacity: 0;
+        height: 0;
+        overflow: hidden;
+        transition: 0.4s;
+    }
+
+    .menu-btn {
+        position: absolute;
+        right: 30px;
+        top: 35px;
+        font-size: 28px;
+        opacity: 1;
+        cursor: pointer;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    #menu:checked~.links {
+        opacity: 1;
+        height: 320px;
+        z-index: 100;
+    }
+
+    .section2 .para {
+        left: 40px;
+    }
+
+    .section2 h1 {
+        left: 40px;
+        font-size: 32px;
+    }
+
+    .section3 {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin: 80px 0;
+        padding: 20px;
+    }
+
+    .section3 .img,
+    .section3 .data,
+    .section3 .icons {
+        width: 80%;
+        height: auto;
+    }
+
+    .section3 .img img {
+        width: 100%;
+    }
+
+    .section4 img {
+        width: 90%;
+        height: auto;
+    }
+
+    .section4 i {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 340px;
+    }
+
+    .section5 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .section6 {
+        width: 100%;
+    }
+
+    .section6 .header {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-left: 0;
+        text-align: center;
+        height: auto;
+    }
+
+    .section6 .body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .section6 .body .card,
+    .section6 .body img,
+    .section6 .body .data3 {
+        width: 90%;
+    }
+
+    .section6 .body img {
+        height: auto;
+    }
+
+    .section7 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .section7 .head {
+        text-align: center;
+    }
+
+    .section7 .cards {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .section7 .cards .first,
+    .section7 .cards .vill,
+    .section7 .cards .villa,
+    .section7 .cards .condo,
+    .section7 .cards .apar,
+    .section7 .cards .pent {
+        width: calc(50% - 20px);
+        box-sizing: border-box;
+    }
+
+    .section7 .cards img {
+        width: 100%;
+        height: 270px;
+    }
+
+    .section8 {
+        margin-left: 0;
+    }
+
+    .section8 .mapp {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .section8 .mapp .map {
+        margin-left: 0;
+    }
+
+    .section8 .mapp .map iframe {
+        width: 700px;
+        height: 400px;
+    }
+
+    .section8 .form {
+        width: 350px;
+    }
+
+    .section9 {
+        margin-top: 850px;
+    }
+
+    .section9 p {
+        text-align: center;
+        padding-left: 0;
+    }
+}
+
+@media (max-width:440px) {
+
+    .section1 h1 {
+        font-size: 28px;
+        left: 15px;
+    }
+
+    .menu-btn {
+        right: 20px;
+    }
+
+    .section2 .para {
+        left: 20px;
+        font-size: 16px;
+    }
+
+    .section2 h1 {
+        left: 20px;
+        font-size: 24px;
+    }
+
+    .section3 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 25px;
+    }
+
+    .section3 .img,
+    .section3 .data,
+    .section3 .icons {
+        width: 95%;
+        height: auto;
+    }
+
+    .section3 .img img {
+        width: 100%;
+    }
+
+    .section4 img {
+        width: 95%;
+        height: auto;
+    }
+
+    .section4 i {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 220px;
+    }
+
+    .section5 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .section6 .header {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .section6 .body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section6 .body .card,
+    .section6 .body img,
+    .section6 .body .data3 {
+        width: 95%;
+    }
+
+    .section7 {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .section7 .head {
+        text-align: center;
+    }
+
+    .section7 .cards {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .section7 .cards .first,
+    .section7 .cards .vill,
+    .section7 .cards .villa,
+    .section7 .cards .condo,
+    .section7 .cards .apar,
+    .section7 .cards .pent {
+        width: 100%;
+        max-width: 380px;
+        box-sizing: border-box;
+    }
+
+    .section7 .cards img {
+        width: 100%;
+        height: auto;
+    }
+
+    .section8 .mapp {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section8 .mapp .map iframe {
+        width: 95%;
+        height: 300px;
+    }
+
+    .section8 .tot {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .section8 .form {
+        width: 85%;
+        padding: 20px;
+    }
+
+    .section8 .form input,
+    .section8 .form textarea {
+        width: 100%;
+    }
+
+    .section9 {
+        margin-top: 900px;
+    }
+
+    .section9 p {
+        text-align: center;
+        padding-left: 0;
+        font-size: 14px;
+    }
+}
